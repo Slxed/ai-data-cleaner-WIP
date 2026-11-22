@@ -24,7 +24,7 @@ LLM_BASE_URL = os.environ.get(
     "https://generativelanguage.googleapis.com/v1beta/openai/",
 )
 # Free-tier Flash model. Change LLM_MODEL in .env if you want a different one.
-LLM_MODEL = os.environ.get("LLM_MODEL", "gemini-3.8-flash")
+LLM_MODEL = os.environ.get("LLM_MODEL", "gemini-3.5-flash")
 # Which environment variable holds the key. The key itself is not stored here.
 LLM_API_KEY_ENV = os.environ.get("LLM_API_KEY_ENV", "GEMINI_API_KEY")
 
